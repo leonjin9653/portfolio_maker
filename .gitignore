@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+output/
+.ipynb_checkpoints/
+.venv/
+data/cache/
+.pytest_cache/
