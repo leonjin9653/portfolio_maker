@@ -2,7 +2,6 @@
 
 A Python robo-advisor that builds two rule-compliant stock portfolios for clients with opposite goals: one wants the best risk-adjusted growth, the other wants the lowest possible volatility. It screens a universe of US and Canadian stocks, constructs each portfolio with constrained optimization, tunes every choice with Bayesian optimization under walk-forward validation, then sizes real share counts in CAD after fees and checks every rule from scratch before exporting.
 
-Built for the CFM 101 term project at the University of Waterloo.
 
 ![Final portfolios of both clients](reports/allocations.png)
 
